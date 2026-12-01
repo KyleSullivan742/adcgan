@@ -14,5 +14,5 @@ build
 # BigGAN-PyTorch/samples/
 # BigGAN-PyTorch/weights/
 # BigGAN-PyTorch/*.npz
-*.pth
+#*.pth
 data/
